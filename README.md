@@ -1,6 +1,9 @@
 # ua-daoo-0037-0002
 Archival inventory and metrical book transcriptions from the State Archives of Odesa Region (DAOO), fond 37, inventory 2. Part of Open Genealogy for Generations. 
 
+https://www.familysearch.org/ru/search/catalog/olib:4092242
+https://www.familysearch.org/ru/search/catalog/olib:3757186
+
 
 Ф. 37. – Оп. 2. – Спр. 108. – [МЕТРИКА]
 Метричні книги Православних церков
@@ -10,7 +13,30 @@ Archival inventory and metrical book transcriptions from the State Archives of O
 Архивное учреждение State Archive. Odesa (Ukraine)
 Архивный номер 37_2_108_2
 Номер группы снимков 005678713
-Familysearch ссылка https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93Q-NQQW?view=explore&cc=3754709&lang=ru&groupId=TH-1961-29836-3352-8
+Familysearch ссылка
+https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93Q-NQQW?view=explore&cc=3754709&lang=ru&groupId=TH-1961-29836-3352-8
+
+
+
+Номер группы снимков
+Место
+Дата
+Тип записей
+Количество снимков
+Название
+Том
+Открыть изображения для группы изображений № 005678713
+005678713
+Владимировка, Херсонский уезд, Херсонская губерния, Российская империя
+1873
+Церковные записи о браке, Церковные записи о рождении, Церковные записи о смерти
+421 снимки
+Метричні книги Православних церков
+37_2_108_2
+Результатов на странице:
+
+50
+
 
 Содержимое группы снимков 37_2_108_2
 
